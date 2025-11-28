@@ -1,0 +1,5 @@
+.env
+venv/
+processed_ids.txt
+cron.log
+__pycache__/

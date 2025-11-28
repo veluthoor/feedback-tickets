@@ -1,0 +1,5 @@
+pymongo
+dnspython
+requests
+google-generativeai
+python-dotenv
